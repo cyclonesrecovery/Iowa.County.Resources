@@ -18,6 +18,23 @@ https://cyclonesrecovery.github.io/Iowa.County.Resources/
 * **Geographic Boundaries**: County (`County.geojson`), municipal limit (`City_Limit_Boundaries_for_the_State_of_Iowa.geojson`), and township (`Political_Township.geojson`) boundary files.
 * **Source Attribution**: Reference links for underlying datasets in `DataSources.csv`.
 
+## Legal Disclaimer & Data Notice
+
+**Informational Purposes Only**  
+The Iowa County Directory and all accompanying datasets, maps, and visualizations are provided strictly for general informational, educational, and research purposes. Nothing on this website or in this repository constitutes legal, financial, medical, public health, or emergency-planning advice.
+
+**No Government Affiliation or Endorsement**  
+This is an independent project and is not affiliated with, endorsed by, or maintained by the State of Iowa, any Iowa county or municipal government, the Iowa Department of Health and Human Services, the U.S. Census Bureau, or any law enforcement, fire, or emergency medical agency.
+
+**Data Accuracy, Completeness & Currency ("As-Is")**  
+All figures—including 2024 municipal and county population estimates, emergency service and healthcare facility counts, 2025 opioid settlement balances and expenditures, and geographic boundary files—are compiled from publicly available sources as listed in `data/DataSources.csv`. Data is provided **"as is"** without warranties of any kind, express or implied. Public datasets may contain reporting lags, omissions, geocoding approximations, or transcription/processing discrepancies. Always verify critical figures directly with the originating agency or official government records before making operational, policy, or financial decisions.
+
+**Not for Emergency Dispatch or Navigation**  
+Facility locations, agency counts, and boundary maps must **not** be used for emergency response, 911 dispatch, routing, or life-safety decision-making. In an emergency, dial **911**.
+
+**Limitation of Liability & External Links**  
+To the fullest extent permitted by law, the project maintainers assume no responsibility or liability for any errors, omissions, or losses arising from the use of, or reliance upon, this website, its code, or its underlying datasets. Links to external third-party or government websites are provided for convenience and source attribution only and do not imply endorsement or guarantee the accuracy of external content.
+
 ## Public Data Sources
 
 All underlying records come from publicly available sources listed in data/DataSources.csv, including:
