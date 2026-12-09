@@ -60,7 +60,7 @@ Notes & Accuracy
 Because this directory aggregates existing public files, coverage, naming conventions, and reporting dates depend on each underlying source. Some datasets include out-of-state or unmapped entries (such as non-Iowa EMS rows or multi-county split cities marked (pt.)), which are filtered or handled carefully when aggregating county-level totals.
 Contributing & Feedback
 
-Spot a missing department, outdated link, or CSV formatting issue? Feel free to open an issue or submit a pull request with updated public source details.
+Spot a missing department, outdated link, or CSV formatting issue? Feel free to open an issue or submit a pull request with updated public source details. HTML, JavaScript, and content created with assistance from Microsoft Copilot, Claude (Anthropic), and Gemini (Google), December 2026.
 
 ## Repository Structure
 
